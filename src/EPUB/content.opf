@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
   <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
-    <meta property="dcterms:modified">2025-08-30T21:15:28Z</meta>
+    <meta property="dcterms:modified">2025-09-15T04:22:51Z</meta>
     <meta name="generator" content="Ebook-lib 0.19.0"/>
     <dc:identifier id="id">20250830211528</dc:identifier>
     <dc:title>कवि भानुभक्तको जीवनचरित्र</dc:title>
@@ -9,17 +9,17 @@
     <dc:creator id="creator">मोतीराम भट्ट</dc:creator>
     <dc:date>2025-08-30T21:15:28Z</dc:date>
     <dc:publisher>Sahityaras</dc:publisher>
-    <source_publisher>साझा प्रकाशन</source_publisher>
-    <source_edition>चौँथो</source_edition>
-    <source_year>२०६८</source_year>
-    <source_isbn>978-9937-32-044-3</source_isbn>
-    <book_about>यो मोतीराम भट्टले स्वयं आदिकवि भानुभक्त आचार्यका बारेमा लेखेको कृति हो। मोतीराम भट्टको यो कृति सन् १९४८ मा पहिलो पटक प्रकाशित भएको हो। यस कृतिमा लेखकले आदिकविको व्यवहारलाई गहिराइपूर्वक विश्लेषण गरेका छन्। भानुभक्तका भतिजासँगको संवादबाट तयार गरिएको यो कृति आदिकविलाई परिचय दिने आधिकारिक कृति मानिन्छ। भट्टले लेखेको पुस्तकमा आदिकविका कृतिका महत्वपूर्ण अंशहरू र उनका अन्तर्निहित विचारहरूबारे पनि उल्लेख गरिएको छ। प्रारम्भिक कविको व्यवहार, उनको जीवनका उतार–चढाव, उनको लेखन शैली, र त्यसमा निहित गहन विचार बुझ्न चाहनेका लागि यस कृतिको कुनै विकल्प छैन।</book_about>
-    <book_genre>जीवनी</book_genre>
-    <book_slug>kavi-bhanubhaktako-jivancharitra</book_slug>
+    <meta name="source_publisher" content="साझा प्रकाशन"></meta>
+    <meta name="source_edition" content="चौँथो"></meta>
+    <meta name="source_year" content="२०६८"></meta>
+    <meta name="source_isbn" content="978-9937-32-044-3"></meta>
+    <meta name="book_about" content="यो मोतीराम भट्टले स्वयं आदिकवि भानुभक्त आचार्यका बारेमा लेखेको कृति हो। मोतीराम भट्टको यो कृति सन् १९४८ मा पहिलो पटक प्रकाशित भएको हो। यस कृतिमा लेखकले आदिकविको व्यवहारलाई गहिराइपूर्वक विश्लेषण गरेका छन्। भानुभक्तका भतिजासँगको संवादबाट तयार गरिएको यो कृति आदिकविलाई परिचय दिने आधिकारिक कृति मानिन्छ। भट्टले लेखेको पुस्तकमा आदिकविका कृतिका महत्वपूर्ण अंशहरू र उनका अन्तर्निहित विचारहरूबारे पनि उल्लेख गरिएको छ। प्रारम्भिक कविको व्यवहार, उनको जीवनका उतार–चढाव, उनको लेखन शैली, र त्यसमा निहित गहन विचार बुझ्न चाहनेका लागि यस कृतिको कुनै विकल्प छैन।"></meta>
+    <meta name="book_genre" content="जीवनी"></meta>
+    <meta name="book_slug" content="kavi-bhanubhaktako-jivancharitra"></meta>
     <meta name="cover" content="cover-img"></meta>
   </metadata>
   <manifest>
-    <item href="../styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
     <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
     <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
     <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
